@@ -4,7 +4,7 @@ public class Principal {
 
         // Crear un estudiante de licenciatura
         EstudianteLicenciatura estudiante1 =
-                new EstudianteLicenciatura("Juan", 20, 85, "ingeniería en Sistemas");
+                new EstudianteLicenciatura("Juan", 20, 85, "Ingeniería en Sistemas");
        
         // Crear un estudiante de posgrado
         EstudiantePosgrado estudiante2 = 

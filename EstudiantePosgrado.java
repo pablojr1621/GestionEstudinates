@@ -17,6 +17,6 @@ public class EstudiantePosgrado extends Estudiante {
 
     // Método exclusivo
     public void realizarInvestigacion() {
-        System.out.println(nombre + "Desarrolla investigación en " + lineaInvestigacion + ".");
+        System.out.println(nombre + " Desarrolla investigación en " + lineaInvestigacion + ".");
     }
 }

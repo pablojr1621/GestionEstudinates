@@ -17,6 +17,6 @@ public class EstudianteLicenciatura extends Estudiante {
     }
     // Método exclusivo de esta subclase
     public void realizarServicioSocial() {
-        System.out.println(nombre + "esta realizando su servicio social.");
+        System.out.println(nombre + " Esta realizando su servicio social.");
     }
 }
