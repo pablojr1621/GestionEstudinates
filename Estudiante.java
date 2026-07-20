@@ -1,12 +1,13 @@
+﻿// Clase base que contiene la información común de todos los estudiantes
 public class Estudiante {
 
-    String nombre;
-    int edad;
-    double promedio;
+    protected String nombre;
+    protected int edad;
+    protected double promedio;
 
-    // Constructor
+    // Constructor de la clase base
     public Estudiante(String nombre, int edad, double promedio) {
-        this.nombre =nombre;
+        this.nombre = nombre;
         this.edad = edad;
         this.promedio = promedio;
     }
